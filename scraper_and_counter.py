@@ -7,5 +7,4 @@ for character in text:
         result += character
 
 from collections import Counter
-l = list(result)
-print('Vowel counter: ', Counter(l))
+print('Vowel counter: ', Counter(result))
